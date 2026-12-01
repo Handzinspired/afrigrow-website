@@ -1,21 +1,35 @@
-# AFRIGROW landing page — Vercel starter
+# AFRIGROW Website 2.0
 
-Responsive Next.js landing page using the draft AFRIGROW identity.
+This is the redesigned Next.js website source for AFRIGROW.
 
-## Run locally
-1. Install Node.js LTS.
-2. Extract the zip and open a terminal in the project folder.
-3. Run `npm install`, then `npm run dev`.
-4. Visit http://localhost:3000.
+## What's included
+- Home page
+- About page
+- For Businesses page with embedded Tally form
+- For Consultants page with embedded Tally form
+- Contact page with embedded Tally form
+- Responsive navigation and footer
+- Brand palette: Forest Green `#123D32`, Growth Lime `#A7D948`, Charcoal `#202B28`, Warm Ivory `#F6F5EF`
+- Typography: Manrope headings and Inter body text
+- Tally forms:
+  - Business: https://tally.so/r/Z9apAy
+  - Consultant: https://tally.so/r/e5RdGO
+  - Contact: https://tally.so/r/xVYe8G
 
-## Deploy to Vercel
-1. Upload the project to a GitHub repository.
-2. Sign in to Vercel and select Add New → Project.
-3. Import the repository and select Deploy.
-4. Add a custom domain in Project Settings when one is chosen.
+## Deploy through GitHub and Vercel
+1. Extract this ZIP on your computer.
+2. Open your `afrigrow-website` GitHub repository.
+3. Replace the existing project files with the contents of this folder. Keep `package.json` at the repository root.
+4. Commit the changes to the `main` branch.
+5. Vercel should automatically start a new deployment.
+6. Wait for the deployment to complete, then test all pages and embedded forms.
 
-## Before public launch
-- Replace `CONTACT_EMAIL` in `app/page.tsx` with an approved AFRIGROW email address.
-- The current CTA links open an email application; they do not store registrations. Connect a form provider or database before collecting leads.
-- Confirm final logo, domain, social handles, contact details and privacy requirements.
-- This is a validation landing page. It describes AFRIGROW's intended model and does not claim diagnostics, matching or implementation services are already operational.
+## Important
+The form pages embed the Tally forms supplied by the project owner. Test each form after deployment, including a test submission to confirm the Tally-to-Google-Sheets integration is working. Google Sheets connection is configured in Tally, not in this website source.
+
+The website describes AFRIGROW's intended model as being developed. It does not claim that matching or advisory services are already generally available.
+
+## Local preview (optional)
+Requires Node.js:
+- `npm install`
+- `npm run dev`
