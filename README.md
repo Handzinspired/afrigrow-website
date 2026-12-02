@@ -1,35 +1,26 @@
-# AFRIGROW Website 2.0
+# ScaleNext Website
 
-This is the redesigned Next.js website source for AFRIGROW.
+The ScaleNext website, adapted from the AFRIGROW Website 2.0 source. It preserves the original five routes, responsive layout, and supplied Tally form connections while carrying forward the venture strategy under the ScaleNext identity.
 
-## What's included
-- Home page
-- About page
-- For Businesses page with embedded Tally form
-- For Consultants page with embedded Tally form
-- Contact page with embedded Tally form
-- Responsive navigation and footer
-- Brand palette: Forest Green `#123D32`, Growth Lime `#A7D948`, Charcoal `#202B28`, Warm Ivory `#F6F5EF`
-- Typography: Manrope headings and Inter body text
-- Tally forms:
-  - Business: https://tally.so/r/Z9apAy
-  - Consultant: https://tally.so/r/e5RdGO
-  - Contact: https://tally.so/r/xVYe8G
+## Brand system
+- Positioning: The Business Growth Infrastructure for Africa
+- Midnight Navy: `#14243A`
+- Electric Blue: `#3768E8`
+- Warm Amber: `#F0A64A`
+- Warm Ivory: `#F5F3EE`
+- Logo assets: `public/scalenext-logo.png`, `public/scalenext-logo-white.png`, and `public/scalenext-icon.png`
 
-## Deploy through GitHub and Vercel
-1. Extract this ZIP on your computer.
-2. Open your `afrigrow-website` GitHub repository.
-3. Replace the existing project files with the contents of this folder. Keep `package.json` at the repository root.
-4. Commit the changes to the `main` branch.
-5. Vercel should automatically start a new deployment.
-6. Wait for the deployment to complete, then test all pages and embedded forms.
+## Pages
+- Home
+- About
+- For Businesses (Tally: `Z9apAy`)
+- For Consultants (Tally: `e5RdGO`)
+- Contact (Tally: `xVYe8G`)
 
-## Important
-The form pages embed the Tally forms supplied by the project owner. Test each form after deployment, including a test submission to confirm the Tally-to-Google-Sheets integration is working. Google Sheets connection is configured in Tally, not in this website source.
+The site describes ScaleNext as developing and validating its model. It does not claim the service, matching, or proposed economics are already generally available or proven.
 
-The website describes AFRIGROW's intended model as being developed. It does not claim that matching or advisory services are already generally available.
+## Local preview
+Requires Node.js. Run `npm install`, then `npm run dev` and open the local URL shown by Next.js.
 
-## Local preview (optional)
-Requires Node.js:
-- `npm install`
-- `npm run dev`
+## Deployment
+This is a source project. Connect it to the intended Git repository and hosting project when ready. Verify the deployment and embedded Tally forms after publishing. The intended domain recorded for the brand is ScaleNext.africa; its registration was not verified here.
